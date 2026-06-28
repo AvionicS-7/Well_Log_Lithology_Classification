@@ -23,8 +23,8 @@ data/processed/*
 !data/processed/.gitkeep
 models/*
 !models/.gitkeep
-reports/figures/*
-!reports/figures/.gitkeep
+#reports/figures/*
+#!reports/figures/.gitkeep
 
 # IDEs and OS
 .vscode/
